@@ -110,3 +110,12 @@ Characters are original streak stand-ins (no likenesses); names in text only. Ta
 - Rowboat ~4 m (typical). Santa María ~18 m hull (estimate, no plans survive).
 - HMS Victory 69.3 m overall. Titanic 269.1 m. USS Gerald R. Ford 337 m. Icon of the Seas 364.75 m.
 - Ever Alot 399.99 m (2022). Seawise Giant 458.45 m (scrapped 2010). Prelude FLNG 488 m (Shell). Eiffel Tower 330 m.
+
+## Short 10: how small can we go? (2026-12-02)
+- Fingertip pad ~16 mm wide (typical adult index finger). Black garden ant (Lasius niger) worker 3-5 mm.
+- House dust mite 0.2-0.3 mm. Human hair 17-180 µm, ~70 µm typical.
+- Red blood cell 6.2-8.2 µm (~7.5 µm); about 25 trillion in an adult. E. coli ~2 µm long, 0.5 µm wide.
+- T4 bacteriophage ~0.2 µm tall. B-DNA 2 nm wide, 0.34 nm rise, 10.5 bp per turn.
+- Carbon atom ~0.34 nm (van der Waals diameter). Carbon-12 nucleus ~5 fm (charge radius 2.47 fm). Proton ~1.7 fm (charge radius 0.84 fm).
+- Quarks: no measured size; upper limits around 10^-18 m.
+- Empty space: nucleus/atom width ~1/70,000, so volume ~1e-14, quoted as 99.9999999999999% empty.

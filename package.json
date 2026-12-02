@@ -22,7 +22,9 @@
     "sound:short08": "python3 audio/make_beat.py 42.0 1.6 0.2 out/music-short08.wav full lift && python3 audio/normalize.py out/music-short08.wav public/audio/short08.wav",
     "render:short08": "remotion render src/index.ts short08 out/short08.mp4",
     "sound:short09": "python3 audio/make_beat.py 50.6 1.6 0.2 out/music-short09.wav full && python3 audio/normalize.py out/music-short09.wav public/audio/short09.wav",
-    "render:short09": "remotion render src/index.ts short09 out/short09.mp4"
+    "render:short09": "remotion render src/index.ts short09 out/short09.mp4",
+    "sound:short10": "python3 audio/make_beat.py 63.4 1.6 0.2 out/music-short10.wav full x deep 41.8 43.4 46.6 && python3 audio/normalize.py out/music-short10.wav public/audio/short10.wav",
+    "render:short10": "remotion render src/index.ts short10 out/short10.mp4"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.3.0",
